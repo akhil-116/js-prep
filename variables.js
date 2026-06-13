@@ -26,3 +26,14 @@ console.log("value of z:",z); // This will log 10
 const s = 15;
 // s = 20; // This will cause an error because 's' is a constant and cannot be reassigned
 console.log("value of s:",s); // This will log 15
+
+
+//Declaration and initialization
+let name; // Declaration
+console.log("Value of name after declaration:", name); // This will log undefined because 'name' is declared but not initialized
+name = "John"; // Initialization
+console.log("Value of name after initialization:", name); // This will log "John"
+
+const age = 30; // Declaration and initialization in one step
+console.log("Value of age:", age); // This will log 30
+
